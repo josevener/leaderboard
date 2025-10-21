@@ -1,0 +1,106 @@
+/* ========== Global Styles ========== */
+body, html, #root {
+  height: 100%;
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  background-color: #f7f7f7; /* Lighter off-white background for the page */
+  font-family: "Inter", "Segoe UI", sans-serif;
+  overflow: hidden; /* prevents scrollbars on full-screen */
+}
+
+/* ========== App Container ========== */
+.app {
+  background-color: #ffffff; /* Main app background is white */
+  margin: 0;
+  padding: 32px; /* Consistent padding */
+  border-radius: 0;
+  height: 100%;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  box-shadow: none;
+}
+
+/* ========== Header ========== */
+.header {
+  position: absolute;
+  top: 32px; /* Adjusted to align with main padding */
+  right: 32px;
+  display: flex;
+  gap: 12px;
+}
+
+.icon-button {
+  /* Use a lighter, more subtle background color for the icons */
+  background: rgba(208, 195, 241, 0.2); 
+  border: none;
+  border-radius: 8px;
+  padding: 8px; /* Slightly larger hit area */
+  cursor: pointer;
+  color: #777; /* Darker, more neutral icon color */
+  transition: all 0.2s ease;
+}
+
+.icon-button:hover {
+  background: rgba(208, 195, 241, 0.4);
+  transform: scale(1.05);
+}
+
+/* ========== Leaderboard Layout ========== */
+.leaderboard-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  /* Increased gap for more space between the columns */
+  gap: 80px; 
+  /* Center the content vertically and horizontally within the available space */
+  margin: auto; 
+  width: 100%;
+  height: 100%;
+  align-items: center;
+  justify-content: center;
+  max-width: 1200px; /* Optional: cap the max width for very large screens */
+  padding-bottom: 60px; /* Space for the refresh label */
+}
+
+.leaderboard-column-wrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  justify-content: center;
+  /* Columns have a fixed maximum width for aesthetics */
+  max-width: 500px; 
+  margin: 0 auto;
+}
+
+/* ========== Refresh Label ========== */
+.refresh-label {
+  position: absolute;
+  bottom: 32px; /* Adjusted to align with main padding */
+  left: 32px;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #777;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+/* ========== Animations ========== */
+@keyframes wave {
+  0% {
+    background-color: rgba(0, 0, 0, 0.06);
+  }
+  50% {
+    background-color: rgba(0, 0, 0, 0.1);
+  }
+  100% {
+    background-color: rgba(0, 0, 0, 0.06);
+  }
+}
+
+/* ========== Scrollbar Hidden ========== */
+::-webkit-scrollbar {
+  display: none;
+}
